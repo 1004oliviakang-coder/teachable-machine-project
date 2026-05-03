@@ -1,9 +1,9 @@
-tensorflow==2.18.0
+tensorflow>=2.15.0,<2.19.0
 tf-keras
 fastapi
 uvicorn
 python-multipart
 pillow
-numpy
+numpy<2.1.0
 python-dotenv
 gdown
