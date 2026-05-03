@@ -1,0 +1,3 @@
+melanoma
+basal_cell_carcinoma
+squamous_cell_carcinoma
